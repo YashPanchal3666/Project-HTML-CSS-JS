@@ -1,0 +1,97 @@
+<html>
+    <head>
+        <title>login form</title>
+    
+    <link rel="stylesheet" href="contect.css">
+    </head>
+    <body>
+       
+            <script>
+                 function myfun(){
+           
+           var a = document.getElementById("phone").value;
+           if(a==""){
+           alert("Please Enter Phone Number ");
+        return false;
+           }
+                if(isNaN(a)){
+                    alert("Enter Only Numeric Value");
+                return false;
+                }
+                if(a.length<10){
+                    alert("Mobile Number Must Be 10 Digit");
+                }
+                if(a.length>10){
+                    alert("Mobile Number Must Be 10 Digit");
+                }
+                 }
+            </script>
+        <section>
+           
+            <div class="login-box">
+                <form action="">
+                    <h2>CONTACT US</h2>
+                    <h4>Phone: +1 973 273 3639</h4>
+                    
+                    <div class="input-box">
+                        <span class="icon">
+                            <ion-icon name="person-circle"></ion-icon>
+                            </ion-icon>
+                        </span>
+                        <input type="text"required id="phone">
+                        <label>Phone No</label>
+                        
+                    </div>
+                    
+                    <div class="input-box">
+                        <span class="icon">
+                            <ion-icon name="mail"></ion-icon>
+                            </ion-icon>
+                        </span>
+                        <input type="email"required>
+                        <label> Message</label>
+                    </div>
+
+                    <div class="input-box">
+                        <span class="icon">
+                            <ion-icon name="lock-closed"></ion-icon>  
+                        </span>
+                        <input type="text"required>
+                     
+                        <label>Feedback</label>
+                     
+                    </div>
+              
+
+                 
+                    
+                    
+
+
+                   
+                        <button type="submit" onclick="return myfun()">Submit</button>
+                        <div class="register-link">
+                            <p>Don't have any account?<a href="validationform.html">Register</a></p>
+                        </div>
+                    </div>
+
+
+                  
+                    
+                
+               
+                     </form>
+                </div>
+               
+              
+        </section>
+  
+            <script  type="module"  src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+            <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons">
+
+            </script>
+            
+           
+            </body>
+            </html>

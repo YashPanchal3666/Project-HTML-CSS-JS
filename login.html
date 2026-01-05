@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+           <head>
+                <link rel="stylesheet" href="style1.css">
+                   <title>LOGIN FORM</title>
+					
+           </head>                           
+               <body>
+                    <section>
+                              <div class="form-box">
+                              <div class="form-value">
+                                <form action="" method="post" name="myform" onsubmit=" return validationemail()">
+                                    <center><h2>LOGIN</h2></center>
+                                       <div class="inputbox">
+                                             <ion-icon name="mail-outline"></ion-icon>
+                                             <input type="email" id="username" name="email" required>
+                                             <label for="">Email</label>
+                                       </div>
+                                              <div class="inputbox">
+                                                <ion-icon name="lock-closed-outline"></ion-icon>
+                                                <input type="password" id="password" name="password" required></input>
+                                                <label for="">Password</label>
+									          </div>
+                                       <div class="forget">
+                                               <label><input type="checkbox">Remember Me
+                                               <a href="#">Forget Password</a></label>
+                                       </div>
+                                    <center><button type="button" id="demo
+									"onclick="sb()">Login</button></center>
+                                       <div class="register">
+                                         <center><p><a href="validationform.html">Don't Have Account Register </a></p></center>
+                                       </div>
+									
+                               </form>
+                                 </div>
+                              </div>
+                      </section>
+                            <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+                            <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>   
+                           </body>
+						   <script>
+  function sb(){
+     var username = document.getElementById("username").value;  
+	 var password = document.getElementById("password").value;  
+	 if(username == "yash@gmail.com" && password == "yashpanchal")
+	 {
+	 alert("Login Successfully");
+	 window.location="menu list.html";
+	 return false;
+	 }
+	 else
+	 {
+	    alert("Wrong input..!!");
+	 }
+	 }
+ 
+</script>
+<script>
+
+function validationemail()
+{
+    var x=document.myform.email.value;
+    var atposition=x.indexOf("@");
+    var dotposition=x.lastIndexOf(".");
+    if(atposition < 1 || dotposition+2>=x/length)
+    {
+     alert("Place enter a valid e-mail address \natposition:"+atposition+"\n dotposition:"+dotposition);
+     return false;
+    }
+}
+</script>
+						   
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

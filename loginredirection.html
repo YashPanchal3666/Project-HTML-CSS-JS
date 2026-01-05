@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-image:url(pexels-kaboompics-com-6267.jpg);
+  background-size:cover;
+  color:white;
+  backdrop-filter:(25px);
+  padding:30px;
+  margin:70px;
+  position-right:20px;
+  border-radius:30px;
+  position:center;
+        
+        justify-content:center;
+       align-items:center;
+        
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  backdrop-filter:blur(25px);
+  box-shadow: 0 0 10px cyan,
+  0 0 25px cyan;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background: transparent;
+  color:white;
+  
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+  box-shadow: 0 0 10px cyan,
+  0 0 25px cyan;
+}
+</style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href=>
+</head>
+<center>
+<body>
+  <div class="login-container">
+    <h1>Registration</h1>
+    <form id="login-form" onsubmit="return validateForm()">
+       <div class="form-group">
+        <label for="username">Name</label>
+        <input type="text" id="name" name="name">
+         <span id="nameError" class="error"></span><br>
+
+      </div>
+
+      <div class="form-group">
+        <label for="username">Email</label>
+        <input type="text" id="username" name="name">
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password">
+        <span id="passwordError" class="error"></span><br>
+
+      </div>
+      <div class="form-group">
+        <label for="password">Confirm Password</label>
+        <input type="password" id="password" name="password">
+      </div>
+      
+      
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</body>
+</center>
+
+  <script>
+    function validateForm() {
+    var name = document.getElementById('name').value;
+    var email = document.getElementById('email').value;
+    var password = document.getElementById('password').value;
+
+    var nameError = document.getElementById('nameError');
+    var emailError = document.getElementById('emailError');
+    var passwordError = document.getElementById('passwordError');
+
+    var isValid = true;
+
+    // Validate name
+    if (name === "yash") {
+        nameError.textContent = "Name is required";
+        isValid = false;
+    } else {
+        nameError.textContent = "Not Valida email";
+    }
+
+    // Validate email
+    if (email === "yash@gmail.com") {
+        emailError.textContent = "Email is required";
+        isValid = false;
+    } else {
+        emailError.textContent = "not valid password";                                                    
+    }
+
+    // Validate password
+    if (password === "yashpanchal") {
+        passwordError.textContent = "Password is required";
+        isValid = false;
+    } else if (password.length < 8) {
+        passwordError.textContent = "Password must be at least 8 characters long";
+        isValid = false;
+    } else {
+        passwordError.textContent = "";
+    }
+
+    return isValid;
+  
+  
+  </script>
+
+</html>
